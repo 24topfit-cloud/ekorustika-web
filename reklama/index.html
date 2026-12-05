@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>EKORUSTIKA MONTAŽE | Zidne obloge Zagreb</title>
-  <meta name="description" content="Profesionalne montaže zidnih obloga u Zagrebu i okolici. Jedan kontakt za sve. Partner OBLOGA.HR za prodaju materijala." />
+  <title>EKORUSTIKA MONTAŽE × OBLOGA.HR</title>
+  <meta name="description" content="Vi budite dizajner svoga doma. Mi ostvarujemo vašu ideju. Od odabira materijala do završne montaže." />
   <link rel="canonical" href="https://ekorustika.com/reklama/" />
   <meta property="og:locale" content="hr_HR" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="EKORUSTIKA MONTAŽE" />
-  <meta property="og:title" content="EKORUSTIKA MONTAŽE | Jedan kontakt za sve" />
-  <meta property="og:description" content="Profesionalne montaže zidnih obloga. Zagreb i okolica. Partner OBLOGA.HR – prodaja dekorativnih obloga." />
+  <meta property="og:title" content="EKORUSTIKA MONTAŽE × OBLOGA.HR" />
+  <meta property="og:description" content="Vi budite dizajner svoga doma. Mi ostvarujemo vašu ideju. Od odabira materijala do završne montaže." />
   <meta property="og:url" content="https://ekorustika.com/reklama/" />
   <meta property="og:image" content="https://ekorustika.com/reklama/og.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -20,69 +20,49 @@
   <meta property="og:video:width" content="1080" />
   <meta property="og:video:height" content="1920" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="EKORUSTIKA MONTAŽE | Jedan kontakt za sve" />
-  <meta name="twitter:description" content="Profesionalne montaže zidnih obloga. Zagreb i okolica. Partner OBLOGA.HR." />
+  <meta name="twitter:title" content="EKORUSTIKA MONTAŽE × OBLOGA.HR" />
+  <meta name="twitter:description" content="Vi budite dizajner svoga doma. Mi ostvarujemo vašu ideju. Od odabira materijala do završne montaže." />
   <meta name="twitter:image" content="https://ekorustika.com/reklama/og.jpg" />
   <style>
     :root { color-scheme: dark; --green: #3dff8a; --blue: #4da3ff; }
     * { box-sizing: border-box; }
-    html, body {
-      margin: 0;
-      height: 100%;
-      background: #05070a;
-      color: #fff;
-      font-family: Montserrat, "Segoe UI", sans-serif;
-      overflow: hidden;
-    }
-    body { height: 100dvh; display: flex; flex-direction: column; }
-    .stage {
-      position: relative;
-      flex: 1 1 auto;
-      min-height: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: #000;
-    }
+    html, body { margin: 0; background: #05070a; color: #fff; font-family: Montserrat, "Segoe UI", sans-serif; }
+    body { display: flex; justify-content: center; }
+    .page { width: min(100%, 480px); }
+    .stage { position: relative; background: #000; }
     video {
-      height: 100%;
-      width: auto;
-      max-width: 100%;
+      width: 100%;
+      height: auto;
       aspect-ratio: 9 / 16;
-      object-fit: contain;
-      background: #000;
       display: block;
+      background: #000;
+      object-fit: contain;
     }
+    video::-webkit-media-controls,
+    video::-webkit-media-controls-enclosure,
+    video::-webkit-media-controls-panel,
+    video::-webkit-media-controls-start-playback-button,
+    video::-webkit-media-controls-overlay-play-button { display: none !important; opacity: 0; }
     #sound {
       position: absolute;
-      top: 10px;
-      right: 10px;
-      width: 44px;
-      height: 44px;
+      top: 8px;
+      right: 8px;
+      width: 40px;
+      height: 40px;
       border-radius: 50%;
       border: 1px solid var(--green);
-      background: rgba(5, 7, 10, 0.72);
+      background: rgba(5, 7, 10, 0.7);
       color: var(--green);
       padding: 0;
     }
     #sound[hidden] { display: none; }
-    #sound svg { width: 22px; height: 22px; display: block; margin: 0 auto; }
-    nav {
-      flex: 0 0 auto;
-      display: grid;
-      gap: 6px;
-      width: 100%;
-      padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
-      background: #05070a;
-    }
-    .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
-    a, button.share {
-      font-family: inherit;
-      color: #fff;
-      text-decoration: none;
-    }
+    #sound svg { width: 20px; height: 20px; display: block; margin: auto; }
+    nav { display: grid; gap: 6px; padding: 8px 8px calc(8px + env(safe-area-inset-bottom)); }
+    .row3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+    .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+    a, button { font-family: inherit; color: #fff; text-decoration: none; }
     .act {
-      min-height: 52px;
+      min-height: 48px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -93,34 +73,25 @@
       font-size: 14px;
       font-weight: 700;
     }
-    .act svg { width: 20px; height: 20px; flex: 0 0 20px; }
     .call { background: #1565e0; border-color: #4da3ff; }
-    .wa { background: #1faa4a; border-color: #3dff8a; }
+    .wa { background: #1faa4a; border-color: var(--green); }
     .site {
-      min-height: 46px;
+      min-height: 44px;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      padding: 6px 12px;
+      justify-content: center;
       border-radius: 12px;
-      border: 1px solid rgba(77, 163, 255, 0.28);
+      border: 1px solid rgba(77, 163, 255, 0.3);
       background: #0c1218;
+      font-size: 15px;
+      font-weight: 700;
     }
-    .site b { font-size: 15px; font-weight: 700; }
-    .site span { color: var(--blue); font-size: 12px; text-align: right; }
-    .site.partner span { color: var(--green); }
-    .foot {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      min-height: 36px;
-    }
+    .site.partner { border-color: rgba(61, 255, 138, 0.45); color: var(--green); }
+    .foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 2px; }
     .sign { line-height: 1.25; }
     .sign strong { display: block; color: var(--green); font-size: 12px; font-weight: 600; }
-    .sign b { display: block; color: #fff; font-size: 13px; font-weight: 600; }
-    button.share {
+    .sign b { display: block; font-size: 13px; font-weight: 600; }
+    #share {
       width: 40px;
       height: 40px;
       border-radius: 50%;
@@ -128,49 +99,38 @@
       background: transparent;
       color: var(--blue);
     }
-    button.share svg { width: 18px; height: 18px; display: block; margin: 0 auto; }
+    #share svg { width: 18px; height: 18px; display: block; margin: auto; }
   </style>
 </head>
 <body>
-  <div class="stage">
-    <video id="spot" src="EKORUSTIKA-MONTAZE-1080x1920.mp4" autoplay muted loop playsinline preload="auto"></video>
-    <button id="sound" type="button" aria-label="Uključi zvuk">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm13.5 3a4.5 4.5 0 0 0-2.5-4.03v8.06A4.5 4.5 0 0 0 17.5 12z"/></svg>
-    </button>
-  </div>
-  <nav aria-label="Kontakt">
-    <div class="row">
-      <a class="act call" href="tel:+385915181266">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11 11 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 7a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11 11 0 0 0 .57 3.6 1 1 0 0 1-.25 1L6.6 10.8z"/></svg>
-        Poziv
-      </a>
-      <a class="act wa" id="whatsapp" href="https://wa.me/385915181266?text=Pozdrav%2C%20zainteresiran%20sam%20za%20monta%C5%BEu%20zidnih%20obloga.%20Molim%20vi%C5%A1e%20informacija.">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2A9.8 9.8 0 0 0 3.5 16.7L2.2 21.8l5.2-1.3A9.8 9.8 0 1 0 12 2.2zm5.6 13.8c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.2-.2-.9-1.2-.9-2.2s.5-1.5.7-1.7.4-.4.6-.4h.4c.2 0 .4 0 .5.4.2.6.6 1.6.7 1.7.1.2 0 .4-.1.5l-.4.5c-.1.1-.2.2 0 .4.3.5.9 1.2 1.5 1.6.5.3.6.3.8.1l.6-.7c.1-.2.3-.1.5-.1.2 0 1.3.6 1.5.7.2.1.3.2.4.3.1.5 0 1.1-.1 1.6z"/></svg>
-        WhatsApp
-      </a>
-      <a class="act" href="mailto:ekorustika@gmail.com">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 6.5A2.5 2.5 0 0 1 5.5 4h13A2.5 2.5 0 0 1 21 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5v-11zm1.8-.2 7.2 4.8 7.2-4.8H4.8zM19 8.2l-6.4 4.3a1 1 0 0 1-1.1 0L5 8.2V17.5c0 .3.2.5.5.5h13c.3 0 .5-.2.5-.5V8.2z"/></svg>
-        E-mail
-      </a>
-    </div>
-    <a class="site" href="https://ekorustika.com">
-      <b>ekorustika.com</b>
-      <span>profesionalne montaže</span>
-    </a>
-    <a class="site partner" href="https://obloga.hr">
-      <b>obloga.hr</b>
-      <span>partner za prodaju zidnih obloga</span>
-    </a>
-    <div class="foot">
-      <a class="sign" href="https://digital.ekorustika.com">
-        <strong>Izradio: EKORUSTIKA DIGITAL</strong>
-        <b>digital.ekorustika.com</b>
-      </a>
-      <button class="share" id="share" type="button" aria-label="Podijeli reklamu">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 16.1a3 3 0 0 0-2.4 1.2l-7-4a3 3 0 0 0 0-2.6l7-4A3 3 0 1 0 15 5a3 3 0 0 0 .1.7l-7 4a3 3 0 1 0 0 4.6l7 4a3 3 0 1 0 3-2.2z"/></svg>
+  <div class="page">
+    <div class="stage">
+      <video id="spot" src="EKORUSTIKA-MONTAZE-1080x1920.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="auto" disableRemotePlayback disablePictureInPicture controlslist="nodownload nofullscreen noremoteplayback noplaybackrate"></video>
+      <button id="sound" type="button" aria-label="Uključi zvuk">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm13.5 3a4.5 4.5 0 0 0-2.5-4.03v8.06A4.5 4.5 0 0 0 17.5 12z"/></svg>
       </button>
     </div>
-  </nav>
+    <nav aria-label="Kontakt">
+      <div class="row3">
+        <a class="act call" href="tel:+385915181266">Poziv</a>
+        <a class="act wa" href="https://wa.me/385915181266?text=Pozdrav%2C%20zainteresiran%20sam%20za%20monta%C5%BEu%20zidnih%20obloga.%20Molim%20vi%C5%A1e%20informacija.">WhatsApp</a>
+        <a class="act" href="mailto:ekorustika@gmail.com">E-mail</a>
+      </div>
+      <div class="row2">
+        <a class="site" href="https://ekorustika.com">ekorustika.com</a>
+        <a class="site partner" href="https://obloga.hr">obloga.hr</a>
+      </div>
+      <div class="foot">
+        <a class="sign" href="https://digital.ekorustika.com">
+          <strong>Izradio: EKORUSTIKA DIGITAL</strong>
+          <b>digital.ekorustika.com</b>
+        </a>
+        <button id="share" type="button" aria-label="Podijeli reklamu">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 16.1a3 3 0 0 0-2.4 1.2l-7-4a3 3 0 0 0 0-2.6l7-4A3 3 0 1 0 15 5a3 3 0 0 0 .1.7l-7 4a3 3 0 1 0 0 4.6l7 4a3 3 0 1 0 3-2.2z"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
   <script>
     const video = document.getElementById("spot");
     const sound = document.getElementById("sound");
@@ -183,6 +143,7 @@
     video.loop = true;
     video.volume = 1;
     video.muted = true;
+    video.setAttribute("controls", "false");
     video.play().then(function () {
       video.muted = false;
       return video.play();
@@ -195,15 +156,12 @@
     sound.addEventListener("click", unlock);
     document.getElementById("share").addEventListener("click", function () {
       const data = {
-        title: "EKORUSTIKA MONTAŽE",
-        text: "Profesionalne montaže zidnih obloga. Jedan kontakt za sve. Partner OBLOGA.HR.",
+        title: "EKORUSTIKA MONTAŽE × OBLOGA.HR",
+        text: "Vi budite dizajner svoga doma. Mi ostvarujemo vašu ideju. Od odabira materijala do završne montaže.",
         url: "https://ekorustika.com/reklama/"
       };
-      if (navigator.share) {
-        navigator.share(data).catch(function () {});
-      } else if (navigator.clipboard) {
-        navigator.clipboard.writeText(data.url);
-      }
+      if (navigator.share) navigator.share(data).catch(function () {});
+      else if (navigator.clipboard) navigator.clipboard.writeText(data.url);
     });
   </script>
 </body>
