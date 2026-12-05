@@ -22,7 +22,13 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="EKORUSTIKA MONTAŽE × OBLOGA.HR" />
   <meta name="twitter:description" content="Vi budite dizajner svoga doma. Mi ostvarujemo vašu ideju. Od odabira materijala do završne montaže." />
-  <meta name="twitter:image" content="https://ekorustika.com/reklama/og.jpg" />
+  <meta name="theme-color" content="#05070a" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="EKORUSTIKA" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icon-192.png" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
   <style>
     :root { color-scheme: dark; --green: #3dff8a; --blue: #4da3ff; }
     * { box-sizing: border-box; }
@@ -152,6 +158,9 @@
       video.play();
     });
     sound.addEventListener("click", unlock);
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("sw.js", { scope: "./" });
+    }
     document.getElementById("share").addEventListener("click", function () {
       const data = {
         title: "EKORUSTIKA MONTAŽE × OBLOGA.HR",
