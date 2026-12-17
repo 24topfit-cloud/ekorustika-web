@@ -1,4 +1,4 @@
-const CACHE = "ekorustika-reklama-v1";
+const CACHE = "ekorustika-reklama-v2";
 const PRECACHE = ["./","index.html","poster.jpg","eko-logo.png","icon-192.png","icon-512.png","icon-maskable.png","manifest.json"];
 
 self.addEventListener("install", function (event) {
