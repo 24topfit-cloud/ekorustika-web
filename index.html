@@ -300,4 +300,17 @@ const bg=document.querySelector('.burger'),nm=document.querySelector('nav.m');bg
 <button id="instBtn" type="button">⬇ Instaliraj aplikaciju</button>
 <script>if('serviceWorker'in navigator){addEventListener('load',()=>navigator.serviceWorker.register('sw.js'))}
 let dp;const ib=document.getElementById('instBtn');addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;ib.style.display='block'});ib.onclick=async()=>{if(!dp)return;dp.prompt();await dp.userChoice;dp=null;ib.style.display='none'};addEventListener('appinstalled',()=>{ib.style.display='none'});</script>
+<style>
+/* plutajuci gumbi ne prekrivaju WhatsApp CTA: vidljivi tek nakon pomicanja ispod CTA gumba */
+.fab3,#instBtn{opacity:0;visibility:hidden;pointer-events:none;transform:translateY(12px);transition:opacity .25s ease,transform .25s ease,visibility .25s}
+body.fabs-on .fab3,body.fabs-on #instBtn{opacity:1;visibility:visible;pointer-events:auto;transform:none}
+@media(max-width:600px){
+ body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+ .fab3{max-width:128px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom))}
+ #instBtn{left:12px;bottom:calc(12px + env(safe-area-inset-bottom));font-size:13px;padding:9px 13px}
+}
+</style>
+<script>
+(function(){var cta=document.querySelector('.cta2');function upd(){var past=cta?cta.getBoundingClientRect().bottom<0:window.scrollY>600;document.body.classList.toggle('fabs-on',past)}addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()})();
+</script>
 </body></html>
